@@ -121,7 +121,7 @@ export default function CyberPortfolio() {
 ];
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-200 font-serif">
+    <div className="min-h-screen bg-slate-950 text-slate-200" style={{ fontFamily: 'Share Tech Mono, monospace' }}>
       {/* Navigation */}
       <nav className="fixed top-0 w-full bg-slate-950/90 backdrop-blur-sm border-b border-slate-800 z-50">
         <div className="max-w-5xl mx-auto px-6 py-4">
@@ -272,10 +272,10 @@ export default function CyberPortfolio() {
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             {Object.entries(skills).map(([category, items]) => (
               <div key={category}>
-                <h3 className="text-xl font-semibold mb-4 text-slate-100 font-mono">{category}</h3>
+                <h3 className="text-xl font-semibold mb-4 text-slate-100">{category}</h3>
                 <div className="flex flex-wrap gap-2">
                   {items.map((skill, idx) => (
-                    <span key={idx} className="px-3 py-1 bg-slate-800 text-slate-300 rounded font-mono text-sm">
+                    <span key={idx} className="px-3 py-1 bg-slate-800 text-slate-300 rounded text-sm">
                       {skill}
                     </span>
                   ))}
@@ -293,7 +293,7 @@ export default function CyberPortfolio() {
           
           {/* Certifications */}
           <div className="mb-12">
-            <h3 className="text-xl font-semibold mb-6 text-slate-100 font-mono flex items-center gap-2">
+            <h3 className="text-xl font-semibold mb-6 text-slate-100 flex items-center gap-2">
               <Award size={20} className="text-emerald-400" />
               Certifications
             </h3>
@@ -301,8 +301,8 @@ export default function CyberPortfolio() {
               {certifications.map((cert, idx) => (
                 <div key={idx} className="bg-slate-800 p-4 rounded border border-slate-700">
                   <div className="flex justify-between items-start mb-1">
-                    <span className="font-mono text-emerald-400 font-semibold">{cert.name}</span>
-                    <span className="text-slate-500 text-sm font-mono">{cert.year}</span>
+                    <span className="text-emerald-400 font-semibold">{cert.name}</span>
+                    <span className="text-slate-500 text-sm">{cert.year}</span>
                   </div>
                   <p className="text-slate-400 text-sm">{cert.full}</p>
                 </div>
@@ -312,7 +312,7 @@ export default function CyberPortfolio() {
 
           {/* CTF & Competitions */}
           <div>
-            <h3 className="text-xl font-semibold mb-6 text-slate-100 font-mono flex items-center gap-2">
+            <h3 className="text-xl font-semibold mb-6 text-slate-100 flex items-center gap-2">
               <Shield size={20} className="text-emerald-400" />
               CTFs
             </h3>
