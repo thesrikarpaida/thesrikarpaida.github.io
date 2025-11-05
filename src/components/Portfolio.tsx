@@ -14,7 +14,9 @@ export default function CyberPortfolio() {
     linkedin: "srikarpaida"
   };
 
-  const about = `Experienced cybersecurity professional with 2+ years specializing in binary exploitation, reverse engineering, and security operations. Passionate about identifying and mitigating security risks, conducting thorough security audits, and implementing defensive strategies to protect critical infrastructure. Actively participating in CTFs in a diverse range of domains including pwn, forensics, OSINT, binary exploitation and reverse engineering.`;
+  // const about = `Experienced cybersecurity professional with 2+ years specializing in binary exploitation, reverse engineering, and security operations. Passionate about identifying and mitigating security risks, conducting thorough security audits, and implementing defensive strategies to protect critical infrastructure. Actively participating in CTFs in a diverse range of domains including pwn, forensics, OSINT, binary exploitation and reverse engineering.`;
+
+  const about = `Greetings, individuals. I am Srikar Paida, a curious individual in the domain of cybersecurity, always asking questions, always solving CTF challenges, always trying to understand everything I can. Forever learning, building, breaking, building again, having no idea what I'm doing (like everyone else).`;
 
   const experience = [
     {
@@ -202,7 +204,7 @@ export default function CyberPortfolio() {
       {/* About Section */}
       <section id="about" className="py-20 px-6 bg-slate-900/50">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl font-normal mb-8 font-mono text-emerald-400" style={{ fontFamily: 'Audiowide, sans-serif' }}>&gt; about</h2>
+          <h2 className="text-3xl font-normal mb-8 font-mono text-emerald-400" style={{ fontFamily: 'Audiowide, sans-serif' }}>&gt; hello there!</h2>
           <p className="text-lg text-slate-300 leading-relaxed max-w-3xl">
             {about}
           </p>
