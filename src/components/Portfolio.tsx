@@ -132,7 +132,7 @@ export default function CyberPortfolio() {
             </div>
             
             {/* Desktop Menu */}
-            <div className="hidden md:flex gap-8 font-mono text-sm">
+            <div className="hidden md:flex gap-8 text-sm">
               <a href="#about" className="hover:text-emerald-400 transition-colors">about</a>
               <a href="#experience" className="hover:text-emerald-400 transition-colors">experience</a>
               <a href="#projects" className="hover:text-emerald-400 transition-colors">projects</a>
@@ -153,7 +153,7 @@ export default function CyberPortfolio() {
 
           {/* Mobile Menu */}
           {mobileMenuOpen && (
-            <div className="md:hidden pt-4 pb-2 flex flex-col gap-3 font-mono text-sm">
+            <div className="md:hidden pt-4 pb-2 flex flex-col gap-3 text-sm">
               <a href="#about" onClick={() => setMobileMenuOpen(false)} className="hover:text-emerald-400 transition-colors">about</a>
               <a href="#experience" onClick={() => setMobileMenuOpen(false)} className="hover:text-emerald-400 transition-colors">experience</a>
               <a href="#projects" onClick={() => setMobileMenuOpen(false)} className="hover:text-emerald-400 transition-colors">projects</a>
@@ -169,11 +169,11 @@ export default function CyberPortfolio() {
       {/* Hero Section */}
       <section className="pt-32 pb-20 px-6">
         <div className="max-w-5xl mx-auto">
-          <div className="mb-4 flex items-center gap-2 text-emerald-400 font-mono text-sm">
+          <div className="mb-4 flex items-center gap-2 text-emerald-400 text-sm">
             <Shield size={16} />
             <span>security professional</span>
           </div>
-          <h1 className="text-5xl sm:text-6xl md:text-7xl font-normal mb-6 text-slate-100">
+          <h1 className="text-5xl sm:text-6xl md:text-7xl font-normal mb-6 text-slate-100" style={{ fontFamily: 'Audiowide, sans-serif' }}>
             {profile.name}
           </h1>
           <p className="text-xl sm:text-2xl text-slate-400 mb-8 font-normal">
@@ -183,17 +183,17 @@ export default function CyberPortfolio() {
             <a href={`https://github.com/${profile.github}`} target="_blank" rel="noopener noreferrer" 
                className="flex items-center gap-2 px-4 py-2 bg-slate-800 hover:bg-slate-700 rounded transition-colors">
               <Github size={18} />
-              <span className="font-mono text-sm">GitHub</span>
+              <span className="text-sm">GitHub</span>
             </a>
             <a href={`https://linkedin.com/in/${profile.linkedin}`} target="_blank" rel="noopener noreferrer"
                className="flex items-center gap-2 px-4 py-2 bg-slate-800 hover:bg-slate-700 rounded transition-colors">
               <Linkedin size={18} />
-              <span className="font-mono text-sm">LinkedIn</span>
+              <span className="text-sm">LinkedIn</span>
             </a>
             <a href={`mailto:${profile.email}`}
                className="flex items-center gap-2 px-4 py-2 bg-emerald-600 hover:bg-emerald-500 rounded transition-colors">
               <Mail size={18} />
-              <span className="font-mono text-sm">Contact</span>
+              <span className="text-sm">Contact</span>
             </a>
           </div>
         </div>
@@ -202,7 +202,7 @@ export default function CyberPortfolio() {
       {/* About Section */}
       <section id="about" className="py-20 px-6 bg-slate-900/50">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl font-normal mb-8 font-mono text-emerald-400">&gt; about</h2>
+          <h2 className="text-3xl font-normal mb-8 font-mono text-emerald-400" style={{ fontFamily: 'Audiowide, sans-serif' }}>&gt; about</h2>
           <p className="text-lg text-slate-300 leading-relaxed max-w-3xl">
             {about}
           </p>
@@ -212,7 +212,7 @@ export default function CyberPortfolio() {
       {/* Experience Section */}
       <section id="experience" className="py-20 px-6">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl font-normal mb-12 font-mono text-emerald-400">&gt; experience</h2>
+          <h2 className="text-3xl font-normal mb-12 font-mono text-emerald-400" style={{ fontFamily: 'Audiowide, sans-serif' }}>&gt; experience</h2>
           <div className="space-y-12">
             {experience.map((job, idx) => (
               <div key={idx} className="border-l-2 border-slate-700 pl-6">
@@ -238,7 +238,7 @@ export default function CyberPortfolio() {
       {/* Projects Section */}
       <section id="projects" className="py-20 px-6 bg-slate-900/50">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl font-bold mb-12 font-mono text-emerald-400">&gt; projects</h2>
+          <h2 className="text-3xl font-bold mb-12 font-mono text-emerald-400" style={{ fontFamily: 'Audiowide, sans-serif' }}>&gt; projects</h2>
           <div className="grid md:grid-cols-2 gap-6">
             {projects.map((project, idx) => (
               <div key={idx} className="bg-slate-900 p-6 rounded border border-slate-800 hover:border-emerald-400/50 transition-colors">
@@ -267,7 +267,7 @@ export default function CyberPortfolio() {
       {/* Skills Section */}
       <section id="skills" className="py-20 px-6">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl font-bold mb-12 font-mono text-emerald-400">&gt; skills</h2>
+          <h2 className="text-3xl font-bold mb-12 font-mono text-emerald-400" style={{ fontFamily: 'Audiowide, sans-serif' }}>&gt; skills</h2>
           
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             {Object.entries(skills).map(([category, items]) => (
@@ -289,7 +289,7 @@ export default function CyberPortfolio() {
       {/* Certifications & Achievements Section */}
       <section id="achievements" className="py-20 px-6 bg-slate-900/50">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl font-normal mb-12 font-mono text-emerald-400">&gt; certifications & achievements</h2>
+          <h2 className="text-3xl font-normal mb-12 font-mono text-emerald-400" style={{ fontFamily: 'Audiowide, sans-serif' }}>&gt; certifications & achievements</h2>
           
           {/* Certifications */}
           <div className="mb-12">

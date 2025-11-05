@@ -1,1 +1,6 @@
 @import "tailwindcss";
+
+@theme {
+  --font-family-mono: "Share Tech Mono", ui-monospace, monospace;
+  --font-family-display: "Audiowide", sans-serif;
+}
