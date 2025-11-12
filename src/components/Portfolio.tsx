@@ -106,11 +106,6 @@ export default function CyberPortfolio() {
 
   const ctfAchievements = [
   {
-    competition: "SANS x WiCyS CTF 2025",
-    rank: "Top 10",
-    description: ""
-  },
-  {
     competition: "BSides NoVA 2025 CTF",
     rank: "2nd place",
     description: "Team: RandomHackers2"
@@ -120,6 +115,11 @@ export default function CyberPortfolio() {
     rank: "7th place",
     description: ""
   },
+  {
+    competition: "SANS x WiCyS CTF 2025",
+    rank: "Top 10",
+    description: ""
+  }
 ];
 
   return (
@@ -140,7 +140,7 @@ export default function CyberPortfolio() {
               <a href="#projects" className="hover:text-emerald-400 transition-colors">projects</a>
               <a href="#skills" className="hover:text-emerald-400 transition-colors">skills</a>
               <a href="#achievements" className="hover:text-emerald-400 transition-colors">achievements</a>
-              {/*<a href="/blog" className="hover:text-emerald-400 transition-colors">blog</a>*/}
+              <a href="/blog" className="text-emerald-400 hover:text-ruby-400 transition-colors">blog</a>
               <a href="#contact" className="hover:text-emerald-400 transition-colors">contact</a>
             </div>
 
@@ -161,7 +161,7 @@ export default function CyberPortfolio() {
               <a href="#projects" onClick={() => setMobileMenuOpen(false)} className="hover:text-emerald-400 transition-colors">projects</a>
               <a href="#skills" onClick={() => setMobileMenuOpen(false)} className="hover:text-emerald-400 transition-colors">skills</a>
               <a href="#achievements" onClick={() => setMobileMenuOpen(false)} className="hover:text-emerald-400 transition-colors">achievements</a>
-              {/*<a href="/blog" onClick={() => setMobileMenuOpen(false)} className="text-ruby-400 hover:text-emerald-400 transition-colors">blog</a>*/}
+              <a href="/blog" onClick={() => setMobileMenuOpen(false)} className="text-ruby-400 hover:text-emerald-400 transition-colors">blog</a>
               <a href="#contact" onClick={() => setMobileMenuOpen(false)} className="hover:text-emerald-400 transition-colors">contact</a>
             </div>
           )}
