@@ -16,7 +16,8 @@ export default function CyberPortfolio() {
 
   // const about = `Experienced cybersecurity professional with 2+ years specializing in binary exploitation, reverse engineering, and security operations. Passionate about identifying and mitigating security risks, conducting thorough security audits, and implementing defensive strategies to protect critical infrastructure. Actively participating in CTFs in a diverse range of domains including pwn, forensics, OSINT, binary exploitation and reverse engineering.`;
 
-  const about = `Greetings, individuals. I am Srikar Paida, a curious individual in the domain of cybersecurity, always asking questions, always solving CTF challenges, always trying to understand everything I can. Forever learning, building, breaking, building again, having no idea what I'm doing (like everyone else).`;
+  const about = `Greetings, individuals. I am Srikar Paida, a curious individual in the domain of cybersecurity, always asking questions, always solving CTF challenges, always trying to understand everything I can. Forever learning, building, breaking, building again, having no idea what I'm doing (like everyone else). 
+  I love binary exploitation, reverse engineering, and forensics.`;
 
   const experience = [
     {
