@@ -25,8 +25,8 @@ export default function CyberPortfolio() {
       company: "Resilience Inc.",
       period: "July 2025 - Present",
       points: [
-        "Conducted web application penetration testing using OWASP ZAP and manual techniques along with network reconnaissance to identify vulnerabilities such as injection flaws, misconfigurations, insecure authentication and assess system exposure.",
-        "Proactively introduced new initiatives for client-facing security assessments including secure code review with free SAST tools and actively collaborated with cross-functional teams to improve the security posture of the organization."
+        "Executed vulnerability scanning and web application penetration testing using Nessus, OWASP ZAP, and manual techniques to identify flaws such as injection issues, misconfigurations, and insecure authentication, and worked with engineering teams to validate and remediate findings.",
+        "Produced detailed vulnerability reports outlining severity, business impact, and remediation timelines, and collaborated with stakeholders to track and verify patching and risk reduction."
       ]
     },
     {
@@ -34,7 +34,7 @@ export default function CyberPortfolio() {
       company: "University of Maryland, College Park",
       period: "Jan 2025 - May 2025",
       points: [
-        "Mentored and instructed undergraduate students in core cybersecurity and big data concepts, addressing questions and organizing in-class hands-on activities.",
+        "Mentored and instructed undergraduate students in core cybersecurity concepts, along with detailed working knowledge of cybersecurity frameworks such as HIPAA, CCPA, CPRA and GDPR, addressing questions and organizing in-class hands-on activities.",
         "Refined course content by facilitating discussions and collaborating with the professor, ensuring coverage of critical topics and effective application of theoretical concepts to real-world scenarios."
       ]
     },
@@ -43,12 +43,11 @@ export default function CyberPortfolio() {
       company: "Integral Ad Science",
       period: "Apr 2022 - Jul 2023",
       points: [
-        "Resolved critical vulnerabilities in project repositories using Cybeats, a newly implemented security platform to the organization, resulting in enhanced code security and reduced organizational risk.",
+        "Resolved critical codebase vulnerabilities identified through Cybeats SCA/SBOM platform and SonarQube, contributing to the organization’s vulnerability management and secure development lifecycle.",
         "Achieved a 6% faster response in resolving priority incidents by serving as the SME for API macro mapping. ",
-        "Enhanced team productivity and reduced new hire integration time by developing standardized, secure onboarding documentation that streamlined onboarding processes for the entire organization.",
-        "Increased dashboard performance by implementing Agile methodology and enhancing the UI and backend features of the prime application of the organization resulting in 3% increase in customer satisfaction.",
-        "Improved code readability by addressing a significant backlog of code quality issues identified in SonarQube reports.",
-        "Modernized the dashboard application by migrating the UI tech stack from AngularJS to ReactJS, resulting in improved performance and maintainability."
+        "Enhanced team productivity and reduced new hire integration time by developing standardized, secure onboarding documentation that streamlined onboarding processes for the entire organization",
+        "Improved the client-facing dashboard performance by implementing Agile methodology and enhancing the UI and backend features of the prime application of the organization resulting in 3% increase in customer satisfaction.",
+        "Modernized the client-facing dashboard application by migrating the UI tech stack from AngularJS to ReactJS, resulting in improved performance and maintainability."
       ]
     },
     {
@@ -57,7 +56,8 @@ export default function CyberPortfolio() {
       period: "Aug 2021 - Mar 2022",
       points: [
         "Managed end-to-end deployment process for a mission-critical energy management system by coordinating with cross-functional teams and resources to ensure successful production releases every time.",
-        "Conducted status checks on production servers, monitoring for performance, security, and uptime, and delivered comprehensive reports to stakeholders on a regular basis, ensuring proactive issue resolution and system reliability. "
+        "Conducted comprehensive vulnerability assessments and security checks on production systems, documenting findings with risk ratings and remediation recommendations.",
+        "Delivered detailed vulnerability reports to stakeholders on a regular basis, enabling risk-informed prioritization of security improvements and ensuring proactive issue resolution."
       ]
     },
     {
@@ -66,7 +66,7 @@ export default function CyberPortfolio() {
       period: "May 2019 - Jul 2019",
       points: [
         "Performed comprehensive research on Public Key Encryption in Cryptography, focusing on developing more efficient algorithms.",
-        "Contributed to the field of cryptography by authoring and publishing a research paper, and presenting findings at the IEEE CICT-2019 conference, leading to broader dissemination and recognition of improved cryptographic methods. "
+        "Contributed to the field of cryptography by authoring and publishing a research paper, and presenting findings at the IEEE CICT-2019 conference, leading to broader dissemination and recognition of improved cryptographic methods."
       ]
     }
   ];
