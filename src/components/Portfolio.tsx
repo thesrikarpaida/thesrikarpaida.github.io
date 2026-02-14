@@ -80,7 +80,7 @@ export default function CyberPortfolio() {
     },
     {
       title: "Web Server in Assembly",
-      description: "Comprehensive testing framework for identifying OWASP Top 10 vulnerabilities in web applications with automated reporting.",
+      description: "A mini HTTP web server written entirely in x64 Assembly language that handles GET and POST requests.",
       tech: ["x64 Assembly"],
       link: "https://github.com/thesrikarpaida/Web-Server-In-Assembly"
     },
