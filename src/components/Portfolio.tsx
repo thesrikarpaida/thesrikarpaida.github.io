@@ -21,12 +21,30 @@ export default function CyberPortfolio() {
 
   const experience = [
     {
+      role: "Lead Cybersecurity Engineer",
+      company: "Resilience Inc.",
+      period: "Dec 2025 - Present",
+      points: [
+        "Lead the cybersecurity engineering team, driving vulnerability management programs, coordinating cross-functional remediation, and mentoring junior engineers.",
+        "Oversee penetration testing engagements and security posture improvements across the organization."
+      ]
+    },
+    {
       role: "Cybersecurity Engineer",
       company: "Resilience Inc.",
-      period: "July 2025 - Present",
+      period: "July 2025 - Nov 2025",
       points: [
         "Executed vulnerability scanning and web application penetration testing using Nessus, OWASP ZAP, and manual techniques to identify flaws such as injection issues, misconfigurations, and insecure authentication, and worked with engineering teams to validate and remediate findings.",
         "Produced detailed vulnerability reports outlining severity, business impact, and remediation timelines, and collaborated with stakeholders to track and verify patching and risk reduction."
+      ]
+    },
+    {
+      role: "LLM Security Researcher",
+      company: "Handshake LLC, MOVE Program",
+      period: "Sep 2025 - Nov 2025",
+      points: [
+        "Trained and fine-tuned large language models on graduate-level, reasoning-intensive cybersecurity problems.",
+        "Evaluated model reasoning quality and iterated on training approaches, including CTF-style problem solving, contributing to the advancement of AI-assisted security tooling. "
       ]
     },
     {
@@ -79,9 +97,15 @@ export default function CyberPortfolio() {
       link: "https://github.com/thesrikarpaida/Spaghetti-The-C2-Framework"
     },
     {
+      title: "StructIQ - AI Construction Tracker",
+      description: "Built a VLM-powered video analysis system (FastAPI + React + Three.js + OpenCV + Claude Vision) for construction site monitoring; designed per-frame structured JSON VLM inference and mul-metric smart frame selection pipeline.",
+      tech: ["Python", "FastAPI", "React", "Three.js", "OpenCV", "Claude Vision"],
+      link: "https://github.com/HavishKolavennu/StructIQ"
+    },
+    {
       title: "Web Server in Assembly",
       description: "A mini HTTP web server written entirely in x64 Assembly language that handles GET and POST requests.",
-      tech: ["x64 Assembly"],
+      tech: ["x64 Assembly", "Linux", "Sockets"],
       link: "https://github.com/thesrikarpaida/Web-Server-In-Assembly"
     },
     {
@@ -93,19 +117,27 @@ export default function CyberPortfolio() {
 
   const skills = {
     "Security Tools": ["Metasploit", "Burp Suite", "Wireshark", "Nmap", "OWASP ZAP"],
-    "Reverse Engineering Tools": ["GDB", "Ghidra", "IDA Free", "Binary Ninja"],
-    "Programming": ["Python", "Bash", "C",, "Assembly", "Java"],
-    "Platforms": ["Linux", "Windows", "AWS", "Docker"],
+    "Reverse Engineering Tools": ["GDB", "Ghidra", "IDA Free", "Binary Ninja", "x64 Assembly"],
+    "Programming": ["Python", "Bash", "C", "Assembly", "Java", "SQL"],
+    "Platforms & Tools": ["Linux", "Windows", "Docker", "LXC/LXD", "Git", "Jira", "Confluence"],
     // "Frameworks": ["MITRE ATT&CK", "NIST", "ISO 27001", "OWASP Top 10"]
   };
 
   const certifications = [
     // { name: "OSCP", full: "Offensive Security Certified Professional", year: "2026" },
+    { name: "SANS GFACT", full: "GIAC Foundational Cybersecurity Technologies", year: "2026" },
     { name: "Security+", full: "CompTIA Security+", year: "2024" },
-    { name: "eJPT", full: "eLearn Junior Penetration Tester", year: "2024" }
+    { name: "eJPT", full: "eLearn Junior Penetration Tester", year: "2024" },
+    { name: "GSEC*", full: "GIAC Security Essentials (pursuing)", year: "2026" },
+    { name: "GCIH*", full: "GIAC Certified Incident Handler (pursuing)", year: "2026" }
   ];
 
   const ctfAchievements = [
+  {
+    competition: "UMD Startup Shell x Ironsite",
+    rank: "Top 10",
+    description: "StructIQ - VLM-powered construction site monitoring system"
+  },
   {
     competition: "BSides NoVA 2025 CTF",
     rank: "2nd place",
@@ -120,6 +152,11 @@ export default function CyberPortfolio() {
     competition: "SANS x WiCyS CTF 2025",
     rank: "Top 10",
     description: ""
+  },
+  {
+    competition: "WiCyS x SANS Scholarship 2025",
+    rank: "Recipient",
+    description: "Awarded to the top 65 cybersecurity professionals globally, recognizing outstanding performance in the SANS x WiCyS CTF and commitment"
   }
 ];
 
