@@ -1,14 +1,50 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Github, Linkedin, Mail, Shield, Lock, Terminal, Database, Cloud, Award, ExternalLink, Menu, X, GraduationCap } from 'lucide-react';
+
+const roles = [
+  "Cybersecurity Professional",
+  "Software Security Engineer",
+  "AI/LLM Security Researcher"
+];
 
 export default function CyberPortfolio() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  // Typewriter effect for the role badge
+  const [roleIndex, setRoleIndex] = useState(0);
+  const [displayText, setDisplayText] = useState("");
+  const [isDeleting, setIsDeleting] = useState(false);
+
+  useEffect(() => {
+    const current = roles[roleIndex];
+    let delay = isDeleting ? 30 : 40;
+    if (!isDeleting && displayText === current) {
+      delay = 2000; // pause on the completed word
+    } else if (isDeleting && displayText === "") {
+      delay = 250; // brief pause before next word
+    }
+    const timeout = setTimeout(() => {
+      if (!isDeleting && displayText === current) {
+        setIsDeleting(true);
+      } else if (isDeleting && displayText === "") {
+        setIsDeleting(false);
+        setRoleIndex((roleIndex + 1) % roles.length);
+      } else {
+        setDisplayText(
+          isDeleting
+            ? current.slice(0, displayText.length - 1)
+            : current.slice(0, displayText.length + 1)
+        );
+      }
+    }, delay);
+    return () => clearTimeout(timeout);
+  }, [displayText, isDeleting, roleIndex]);
 
   // Sample data - replace with your actual information
   const profile = {
     name: "Srikar Paida",
     title: "Cybersecurity Professional",
-    tagline: "Software Security Engineer | Active CTF Player",
+    tagline: "Forever building, breaking, and learning | Active CTF Player",
     email: "srikar.paida100@gmail.com",
     github: "thesrikarpaida",
     linkedin: "srikarpaida"
@@ -267,10 +303,9 @@ export default function CyberPortfolio() {
       {/* Hero Section */}
       <section className="pt-32 pb-20 px-6">
         <div className="max-w-5xl mx-auto">
-          <div className="mb-4 flex items-center gap-2 text-emerald-400 text-sm">
-            <Shield size={16} />
-            {/* <span>software engineer · security mindset</span> */}
-            <span>{profile.title}</span>
+          <div className="mb-4 flex items-center gap-2 text-emerald-400 text-sm min-h-[1.5rem]">
+            <Shield size={16} className="shrink-0" />
+            <span>{displayText}<span className="animate-pulse">█</span></span>
           </div>
           <h1 className="text-5xl sm:text-6xl md:text-7xl font-normal mb-6 text-slate-100" style={{ fontFamily: 'Audiowide, sans-serif' }}>
             {profile.name}
