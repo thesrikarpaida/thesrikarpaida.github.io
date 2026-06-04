@@ -192,10 +192,10 @@ export default function CyberPortfolio() {
 
   const certifications = [
     // { name: "OSCP", full: "Offensive Security Certified Professional", year: "2026" },
+    { name: "SANS GSEC", full: "GIAC Security Essentials Certification", year: "2026" },
     { name: "SANS GFACT", full: "GIAC Foundational Cybersecurity Technologies", year: "2026" },
     { name: "Security+", full: "CompTIA Security+", year: "2024" },
     { name: "eJPT", full: "eLearn Junior Penetration Tester", year: "2024" },
-    { name: "GSEC*", full: "GIAC Security Essentials (pursuing)", year: "2026" },
     { name: "GCIH*", full: "GIAC Certified Incident Handler (pursuing)", year: "2026" }
   ];
 
