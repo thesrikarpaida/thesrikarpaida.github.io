@@ -206,6 +206,11 @@ export default function CyberPortfolio() {
     description: ""
   },
   {
+    competition: "SANS Core NetWars 12 (Debut, 2026)",
+    rank: "Top 10",
+    description: ""
+  },
+  {
     competition: "Tenable x AWS CTF 2026",
     rank: "Top 10",
     description: ""
