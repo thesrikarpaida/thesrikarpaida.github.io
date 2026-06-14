@@ -192,11 +192,40 @@ export default function CyberPortfolio() {
 
   const certifications = [
     // { name: "OSCP", full: "Offensive Security Certified Professional", year: "2026" },
-    { name: "SANS GSEC", full: "GIAC Security Essentials Certification", year: "2026" },
-    { name: "SANS GFACT", full: "GIAC Foundational Cybersecurity Technologies", year: "2026" },
-    { name: "Security+", full: "CompTIA Security+", year: "2024" },
-    { name: "eJPT", full: "eLearn Junior Penetration Tester", year: "2024" },
-    { name: "GCIH*", full: "GIAC Certified Incident Handler (pursuing)", year: "2026" }
+    {
+      name: "SANS GSEC",
+      full: "GIAC Security Essentials Certification",
+      year: "2026",
+      badge: "https://images.credly.com/images/8e6bde54-8a33-4ec0-9d70-90fcde581bcf/image.png",
+      link: "https://www.credly.com/badges/f2ab3a56-45c5-40a5-a977-0cecb1cfa744/public_url"
+    },
+    {
+      name: "SANS GFACT",
+      full: "GIAC Foundational Cybersecurity Technologies",
+      year: "2026",
+      badge: "https://images.credly.com/images/2d9b3293-9295-4ac3-a326-1bb7013225a4/image.png",
+      link: "https://www.credly.com/badges/615987d7-b26a-49ec-b0de-a286ebd7008b/public_url"
+    },
+    {
+      name: "Security+",
+      full: "CompTIA Security+",
+      year: "2024",
+      badge: "https://images.credly.com/images/80d8a06a-c384-42bf-ad36-db81bce5adce/blob",
+      link: "https://www.credly.com/badges/59cff5d2-c43e-46b0-bf2d-097e210d2913/public_url"
+    },
+    {
+      name: "eJPT",
+      full: "eLearn Junior Penetration Tester",
+      year: "2024",
+      badge: "https://pdf.ms.credential.net/badge/image?env=production&credential=n76145vs",
+      link: "https://www.credential.net/40b38e6c-8236-4b6f-b4b9-ab6f4f7f0c43"
+    },
+    {
+      name: "GCIH",
+      full: "GIAC Certified Incident Handler",
+      year: "2026",
+      pursuing: true
+    }
   ];
 
   const ctfAchievements = [
@@ -442,17 +471,63 @@ export default function CyberPortfolio() {
               <Award size={20} className="text-emerald-400" />
               Certifications
             </h3>
-            <div className="grid sm:grid-cols-2 gap-4">
-              {certifications.map((cert, idx) => (
-                <div key={idx} className="bg-slate-800 p-4 rounded border border-slate-700">
-                  <div className="flex justify-between items-start mb-1">
-                    <span className="text-emerald-400 font-semibold">{cert.name}</span>
-                    <span className="text-slate-500 text-sm">{cert.year}</span>
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+              {certifications.map((cert, idx) => {
+                const inner = (
+                  <div className="bg-slate-800 p-4 rounded border border-slate-700 hover:border-emerald-400/50 transition-colors flex flex-col items-center text-center h-full">
+                    {cert.badge ? (
+                      <img
+                        src={cert.badge}
+                        alt={cert.full}
+                        className="w-24 h-24 object-contain mb-3"
+                      />
+                    ) : (
+                      <div className="w-24 h-24 mb-3 rounded-full border-2 border-dashed border-slate-600 flex items-center justify-center">
+                        <Lock size={26} className="text-slate-600" />
+                      </div>
+                    )}
+                    <span className="text-emerald-400 font-semibold text-sm">{cert.name}</span>
+                    <p className="text-slate-400 text-xs mt-1 leading-snug">{cert.full}</p>
+                    <span className="text-slate-500 text-xs mt-2 font-mono">
+                      {cert.pursuing ? "In Progress" : cert.year}
+                    </span>
                   </div>
-                  <p className="text-slate-400 text-sm">{cert.full}</p>
-                </div>
-              ))}
+                );
+                return cert.link ? (
+                  <a key={idx} href={cert.link} target="_blank" rel="noopener noreferrer" className="block h-full">
+                    {inner}
+                  </a>
+                ) : (
+                  <div key={idx} className="h-full">{inner}</div>
+                );
+              })}
             </div>
+          </div>
+
+          {/* Professional Recognition */}
+          <div className="mb-12">
+            <h3 className="text-xl font-semibold mb-6 text-slate-100 flex items-center gap-2">
+              <Award size={20} className="text-emerald-400" />
+              Professional Recognition
+            </h3>
+            <a
+              href="https://www.credly.com/badges/8bb0938f-d7bf-4071-a85b-4b3ca69684c8/public_url"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-5 bg-slate-800 p-5 rounded border border-slate-700 hover:border-emerald-400/50 transition-colors"
+            >
+              <img
+                src="https://images.credly.com/images/efd77bd2-ab34-4323-b427-47b3e7136029/image.png"
+                alt="GIAC Advisory Board"
+                className="w-24 h-24 object-contain shrink-0"
+              />
+              <div>
+                <span className="text-emerald-400 font-semibold">GIAC Advisory Board</span>
+                <p className="text-slate-400 text-sm mt-1 leading-relaxed">
+                  Member of the GIAC Advisory Board, a distinction earned through top-tier performance on GIAC certification exams.
+                </p>
+              </div>
+            </a>
           </div>
 
           {/* CTF & Competitions */}
