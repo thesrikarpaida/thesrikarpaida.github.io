@@ -52,7 +52,7 @@ export default function CyberPortfolio() {
 
   // const about = `Experienced cybersecurity professional with 2+ years specializing in binary exploitation, reverse engineering, and security operations. Passionate about identifying and mitigating security risks, conducting thorough security audits, and implementing defensive strategies to protect critical infrastructure. Actively participating in CTFs in a diverse range of domains including pwn, forensics, OSINT, binary exploitation and reverse engineering.`;
 
-  const about = `Greetings, individuals. I am Srikar Paida, a curious engineer who lives at the intersection of building and breaking. I write software, full-stack apps, backend services, and the occasional web server in pure assembly, and I bring a security mindset to everything I ship. Always asking questions, always solving CTF challenges, always trying to understand everything I can. Forever learning, building, breaking, building again, having no idea what I'm doing (like everyone else).
+  const about = `Greetings, individuals. I am Srikar Paida, a curious engineer who lives at the intersection of building and breaking. I write software, break applications, do CTFs, and I bring a security mindset to everything I ship. Always asking questions, solving CTF challenges, trying to understand everything I can. Forever learning, building, breaking, building again, having no idea what I'm doing (like everyone else).
   I love binary exploitation, reverse engineering, and forensics.`;
 
   type ExperienceEntry = {
@@ -65,17 +65,29 @@ export default function CyberPortfolio() {
 
   const experience: ExperienceEntry[] = [
     {
+      role: "LLM Security Researcher",
+      company: "Handshake LLC",
+      period: "Sep 2025 - Jul 2026",
+      points: [
+        "Performed prompt engineering across a range of model-training projects, designing, iterating on, and validating prompts to elicit correct, well-reasoned model behavior.",
+        "Worked on projects built around open-source GitHub repositories, training models on those codebases so they could interpret reported issues and implement working, verifiable fixes.",
+        "Trained and fine-tuned large language models on AI/ML and security research papers, and on graduate-level, reasoning-intensive problems.",
+        "Crafted adversarial questions and prompts designed to stress-test models and deliberately induce failure, surfacing reasoning failure modes and safety boundary violations.",
+        "Built repeatable evaluation harnesses to measure model reasoning quality and iterate on training approaches."
+      ]
+    },
+    {
       company: "Resilience Inc.",
-      period: "July 2025 - Present",
+      period: "July 2025 - July 2026",
       roles: [
         {
           role: "Lead Cybersecurity Engineer",
-          period: "Dec 2025 - Present",
+          period: "Dec 2025 - Jul 2026",
           points: [
-            "Lead the cybersecurity engineering team, driving vulnerability management programs, coordinating cross-functional remediation, and mentoring junior engineers.",
-            "Oversee penetration testing engagements and security posture improvements across the organization.",
-            "Manage end-to-end patching workflows using CVSS-based prioritization and structured triage documentation, reducing unresolved critical findings.",
-            "Produce detailed vulnerability reports outlining remediation timelines, exploitation contexts, and risk ratings for engineering stakeholders and executive leadership."
+            "Led the cybersecurity engineering team, driving vulnerability management programs, coordinating cross-functional remediation, and mentoring junior engineers.",
+            "Oversaw penetration testing engagements and security posture improvements across the organization.",
+            "Managed end-to-end patching workflows using CVSS-based prioritization and structured triage documentation, reducing unresolved critical findings.",
+            "Produced detailed vulnerability reports outlining remediation timelines, exploitation contexts, and risk ratings for engineering stakeholders and executive leadership."
           ]
         },
         {
@@ -87,16 +99,6 @@ export default function CyberPortfolio() {
             "Produced detailed vulnerability reports outlining severity, business impact, and remediation timelines, and collaborated with engineering teams to verify patching and risk reduction."
           ]
         }
-      ]
-    },
-    {
-      role: "LLM Security Researcher",
-      company: "Handshake LLC, MOVE Program",
-      period: "Sep 2025 - Nov 2025",
-      points: [
-        "Trained and fine-tuned large language models on graduate-level, reasoning-intensive cybersecurity problems.",
-        "Identified reasoning failure modes and safety boundary violations in LLMs by evaluating model outputs for adversarial susceptibility using CTF-style problem construction.",
-        "Evaluated model reasoning quality and iterated on training approaches, contributing to improved AI-assisted security tooling."
       ]
     },
     {
@@ -152,10 +154,16 @@ export default function CyberPortfolio() {
 
   const projects = [
     {
-      title: "StructIQ - AI Construction Tracker",
-      description: "Full-stack VLM-powered video analysis system (FastAPI + React + Three.js + OpenCV + Claude Vision) for construction site monitoring; designed per-frame structured JSON inference and a multi-metric smart frame selection pipeline.",
-      tech: ["Python", "FastAPI", "React", "Three.js", "OpenCV", "Claude Vision"],
-      link: "https://github.com/HavishKolavennu/StructIQ"
+      title: "mcp-hayabusa - AI-Driven DFIR & Detection Coverage",
+      description: "MCP server exposing Hayabusa EVTX forensics and a 4,965-rule Sigma knowledge base to an AI assistant, with ATT&CK coverage rollup across 332 techniques and a sandboxed subprocess choke point.",
+      tech: ["Python", "FastMCP", "MCP", "Sigma", "MITRE ATT&CK", "Hayabusa", "pytest"],
+      link: "https://github.com/thesrikarpaida/mcp-hayabusa"
+    },
+    {
+      title: "DIGEST - Automated Security Intel Feed",
+      description: "Weekly-running GitHub Actions pipeline that aggregates offensive-security RSS feeds, deduplicates them, and uses an LLM to summarize, tag and severity-rate each item into a published feed.",
+      tech: ["Python", "GitHub Actions", "LLM", "Jekyll", "RSS", "Automation"],
+      link: "https://rm-fr.dev/digest/"
     },
     {
       title: "Windows-based Command-and-Control Framework",
@@ -164,15 +172,21 @@ export default function CyberPortfolio() {
       link: "https://github.com/thesrikarpaida/Spaghetti-The-C2-Framework"
     },
     {
+      title: "Penetration Testing Enterprise Systems",
+      description: "Identified and documented critical vulnerabilities by executing black-box penetration testing on Windows and Linux systems, producing comprehensive technical and executive-level reports that enabled stakeholders to understand and mitigate key security risks.",
+      tech: ["Kali Linux", "Metasploit", "Nmap", "Other Pentesting tools"]
+    },
+    {
       title: "Web Server in Assembly",
       description: "A functional HTTP web server written entirely in x64 Assembly, handling GET and POST requests via raw socket calls. A study in protocol-level systems programming.",
       tech: ["x64 Assembly", "Linux", "Sockets"],
       link: "https://github.com/thesrikarpaida/Web-Server-In-Assembly"
     },
     {
-      title: "Penetration Testing Enterprise Systems",
-      description: "Identified and documented critical vulnerabilities by executing black-box penetration testing on Windows and Linux systems, producing comprehensive technical and executive-level reports that enabled stakeholders to understand and mitigate key security risks.",
-      tech: ["Kali Linux", "Metasploit", "Nmap", "Other Pentesting tools"]
+      title: "StructIQ - AI Construction Tracker",
+      description: "Full-stack VLM-powered video analysis system (FastAPI + React + Three.js + OpenCV + Claude Vision) for construction site monitoring; designed per-frame structured JSON inference and a multi-metric smart frame selection pipeline.",
+      tech: ["Python", "FastAPI", "React", "Three.js", "OpenCV", "Claude Vision"],
+      link: "https://github.com/HavishKolavennu/StructIQ"
     }
   ];
 
@@ -180,12 +194,12 @@ export default function CyberPortfolio() {
     "Engineering": {
       "Languages": ["Python", "C", "Java", "SQL", "Bash", "Assembly (x64)"],
       "Web & Software Development": ["ReactJS", "AngularJS", "FastAPI", "Three.js", "OpenCV", "REST APIs"],
-      "Platforms & DevOps": ["Linux", "Windows", "Docker", "LXC/LXD", "Git", "Agile", "Jira", "Confluence"],
-      "AI / LLM": ["LLM Adversarial Evaluation", "Reasoning Failure Analysis", "LLM Fine-tuning", "VLM Inference Pipelines"]
+      "Platforms & DevOps": ["Linux", "Windows", "Docker", "LXC/LXD", "Git", "Agile", "Jira", "Confluence", "Tailscale"],
+      "AI / LLM": ["LLM Adversarial Evaluation", "Reasoning Failure Analysis", "LLM Fine-tuning", "VLM Inference Pipelines", "Prompt engineering", "MCP server development", "FastMCP"]
     },
     "Security": {
       "Offensive Security": ["Penetration Testing", "Vulnerability Management", "C2 Development", "Reverse Engineering", "Binary Exploitation"],
-      "Incident Response & Forensics": ["Threat Analysis", "Intrusion Pattern Recognition", "CTF Forensics", "Incident Triage", "CVSS"],
+      "Incident Response & Forensics": ["Threat Analysis", "Intrusion Pattern Recognition", "CTF Forensics", "Incident Triage"],
       "Security & RE Tools": ["Burp Suite", "Metasploit", "Nmap", "Wireshark", "OWASP ZAP", "Nessus", "GDB", "Ghidra", "IDA Free", "Binary Ninja"]
     }
   };
@@ -240,12 +254,17 @@ export default function CyberPortfolio() {
     description: ""
   },
   {
+    competition: "SANS Core NetWars August 2026",
+    rank: "Top 5",
+    description: ""
+  },
+  {
     competition: "Tenable x AWS CTF 2026",
     rank: "Top 10",
     description: ""
   },
   {
-    competition: "UMD Startup Shell x Ironsite",
+    competition: "UMD Startup Shell x Ironsite Hackathon",
     rank: "Top 10",
     description: "StructIQ - VLM-powered construction site monitoring system"
   },
