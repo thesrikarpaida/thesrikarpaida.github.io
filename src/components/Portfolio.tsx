@@ -65,7 +65,7 @@ export default function CyberPortfolio() {
 
   const experience: ExperienceEntry[] = [
     {
-      role: "LLM Security Researcher",
+      role: "Prompt Engineer",
       company: "Handshake LLC",
       period: "Sep 2025 - Jul 2026",
       points: [
