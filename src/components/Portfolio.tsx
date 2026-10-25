@@ -207,6 +207,13 @@ export default function CyberPortfolio() {
   const certifications = [
     // { name: "OSCP", full: "Offensive Security Certified Professional", year: "2026" },
     {
+      name: "SANS GCIH",
+      full: "GIAC Certified Incident Handler",
+      year: "2026",
+      badge: "https://images.credly.com/images/c3e2745b-2f30-4e6b-9290-f7557a705181/image.png",
+      link: "https://www.credly.com/badges/a7dc7edc-8e99-4409-b295-bfcc90912df9/public_url"
+    },
+    {
       name: "SANS GSEC",
       full: "GIAC Security Essentials Certification",
       year: "2026",
@@ -233,16 +240,15 @@ export default function CyberPortfolio() {
       year: "2024",
       badge: "https://pdf.ms.credential.net/badge/image?env=production&credential=n76145vs",
       link: "https://www.credential.net/40b38e6c-8236-4b6f-b4b9-ab6f4f7f0c43"
-    },
-    {
-      name: "GCIH",
-      full: "GIAC Certified Incident Handler",
-      year: "2026",
-      pursuing: true
     }
   ];
 
   const ctfAchievements = [
+  {
+    competition: "WiCyS Mid-Atlantic CTF 2026",
+    rank: "1st place",
+    description: ""
+  },
   {
     competition: "SANS Core NetWars Tournament - North America 2026",
     rank: "Top 5",
