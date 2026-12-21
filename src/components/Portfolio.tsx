@@ -250,6 +250,11 @@ export default function CyberPortfolio() {
     description: ""
   },
   {
+    competition: "Bloomberg x WiCyS CTF 2026",
+    rank: "2nd place",
+    description: ""
+  },
+  {
     competition: "SANS Core NetWars Tournament - North America 2026",
     rank: "Top 5",
     description: ""
