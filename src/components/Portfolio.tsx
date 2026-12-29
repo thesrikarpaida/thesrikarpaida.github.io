@@ -45,7 +45,7 @@ export default function CyberPortfolio() {
     name: "Srikar Paida",
     title: "Cybersecurity Professional",
     tagline: "Forever building, breaking, and learning | Active CTF Player",
-    email: "srikar.paida100@gmail.com",
+    email: "hi@srikarpaida.dev",
     github: "thesrikarpaida",
     linkedin: "srikarpaida"
   };
